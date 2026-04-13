@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta name="viewport" content="width=device-width, initial-scale=1.0">    
+<meta charset="UTF-8">
+<title>Tabela</title>
+<style>
+    body {
+        font-family: "Roboto Mono", monospace;
+        background-color: #DFB6B2;
+        padding: 20px;
+    }
+
+    h1 {
+        text-align: center;
+    }
+
+    table {
+        width: 80%;
+        margin: auto;
+        border-collapse: collapse;
+        background-color: rgb(255, 255, 255);
+    }
+
+    th, td {
+        padding: 10px;
+        text-align: center;
+    }
+
+    th {
+        background-color: #0A4174;
+        color: white;
+    }
+
+    tr:hover {
+        background-color: #d5e2fa;
+    }
+
+    .libertadores {
+        background-color: #7BBDE8;
+    }
+
+    .pre-libertadores {
+        background-color: #FFBB6E;
+    }
+
+    .sula {
+        background-color: #8EB69B;
+    }
+
+    .rebaixamento {
+        background-color: #ff8478;
+    }
+
+    .texto {
+    display: flex;
+    gap: 6px;
+    justify-content: center;
+    flex-wrap: wrap;
+}
+
+.nomes {
+    display: flex;
+    align-items: center;
+    gap: 6px;
+    color: #000000;
+}
+
+.texto_cor {
+    width: 20px;
+    height: 20px;
+    border-radius: 3px;
+}
+</style>
+</head>
+<body>
+
+<center><img src="imagens/Brasileiro Série A.png" width="20%" height="20%"></center>
+
+<div class="texto">
+    <div class="nomes"><div class="texto_cor" style="background:#7BBDE8"></div> Libertadores</div>
+    <div class="nomes"><div class="texto_cor" style="background:#FFBB6E"></div> Pré-Libertadores</div>
+    <div class="nomes"><div class="texto_cor" style="background:#8EB69B"></div> Sul-Americana</div>
+    <div class="nomes"><div class="texto_cor" style="background:#ff8478"></div> Rebaixamento</div>
+</div>
+
+<br>
+
+<div style="width:100%; overflow-x:auto; -webkit-overflow-scrolling:touch;">
+<table>
+<tr>
+    <th>Pos</th>
+    <th>Time</th>
+    <th>P</th>
+    <th>J</th>
+    <th>V</th>
+    <th>E</th>
+    <th>D</th>
+</tr>
+
+<tr class="libertadores"><td>1</td><td>Flamengo<td>79</td><td>38</td><td>23</td><td>10</td><td>5</td></tr>
+<tr class="libertadores"><td>2</td><td>Palmeiras</td><td>76</td><td>38</td><td>23</td><td>7</td><td>8</td></tr>
+<tr class="libertadores"><td>3</td><td>Cruzeiro</td><td>70</td><td>38</td><td>19</td><td>13</td><td>6</td></tr>
+<tr class="libertadores"><td>4</td><td>Mirassol</td><td>67</td><td>38</td><td>18</td><td>13</td><td>7</td></tr>
+<tr class="libertadores"><td>5</td><td>Fluminense</td><td>64</td><td>38</td><td>19</td><td>7</td><td>12</td></tr>
+
+<tr class="pre-libertadores"><td>6</td><td>Botafogo</td><td>63</td><td>38</td><td>17</td><td>12</td><td>9</td></tr>
+<tr class="pre-libertadores"><td>7</td><td>Bahia</td><td>60</td><td>38</td><td>17</td><td>9</td><td>12</td></tr>
+
+<tr class="sula"><td>8</td><td>São Paulo</td><td>51</td><td>38</td><td>14</td><td>9</td><td>15</td></tr>
+<tr class="sula"><td>9</td><td>Grêmio</td><td>49</td><td>38</td><td>13</td><td>10</td><td>15</td></tr>
+<tr class="sula"><td>10</td><td>Bragantino</td><td>48</td><td>38</td><td>14</td><td>6</td><td>18</td></tr>
+<tr class="sula"><td>11</td><td>Atlético-MG</td><td>48</td><td>38</td><td>12</td><td>12</td><td>14</td></tr>
+<tr class="sula"><td>12</td><td>Santos</td><td>47</td><td>38</td><td>12</td><td>11</td><td>15</td></tr>
+<tr class="sula"><td>13</td><td>Corinthians</td><td>47</td><td>38</td><td>12</td><td>11</td><td>15</td></tr>
+<tr class="sula"><td>14</td><td>Vasco da Gama</td><td>45</td><td>38</td><td>13</td><td>6</td><td>19</td></tr>
+<tr><td>15</td><td>EC Vítoria</td><td>45</td><td>38</td><td>11</td><td>12</td><td>15</td></tr>
+<tr><td>16</td><td>Internacional</td><td>44</td><td>38</td><td>11</td><td>11</td><td>16</td></tr>
+
+<tr class="rebaixamento"><td>17</td><td>Ceará SC</td><td>43</td><td>38</td><td>11</td><td>10</td><td>17</td></tr>
+<tr class="rebaixamento"><td>18</td><td>Fortaleza</td><td>43</td><td>38</td><td>11</td><td>10</td><td>17</td></tr>
+<tr class="rebaixamento"><td>19</td><td>Juventude</td><td>35</td><td>38</td><td>9</td><td>8</td><td>21</td></tr>
+<tr class="rebaixamento"><td>20</td><td>Sport Recife</td><td>17</td><td>38</td><td>2</td><td>11</td><td>25</td></tr>
+
+</table>
+</div>
+</body>
+</html>
